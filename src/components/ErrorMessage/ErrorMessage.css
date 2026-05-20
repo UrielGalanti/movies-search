@@ -1,0 +1,16 @@
+.error-message {
+  background-color: rgba(255, 77, 77, 0.1);
+  border: 1px solid rgba(255, 77, 77, 0.2);
+  border-radius: 8px;
+  padding: 1.2rem;
+  text-align: center;
+  max-width: 500px;
+  margin: 2rem auto;
+  width: 100%;
+}
+
+.error-message p {
+  color: var(--error);
+  font-size: 1rem;
+  font-weight: 500;
+}
